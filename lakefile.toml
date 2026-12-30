@@ -1,0 +1,16 @@
+name = "centro_affine_normal_flows"
+version = "0.1.0"
+defaultTargets = ["CentroAffine"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "gauss_curvature_support_flow"
+git = "https://github.com/mohammadivaki/gauss-curvature-support-flow.git"
+rev = "59cce0bd50fe29526219f5116bc9e6b851d17f43"
+
+[[lean_lib]]
+name = "CentroAffine"
