@@ -19,12 +19,17 @@ Lean 4 (`v4.37.0`) formalization of *Centro-affine normal flows on curves: Harna
 
 ## Source Correspondence
 
+<details>
+<summary>Statements and proofs</summary>
+
 - **§1.** The [normal velocity](CentroAffine/CurveMotion.lean) determines the evolution of the support function. We also [recover the convex body](CentroAffine/GeometryReconstruction.lean) from its support function.
 - **§2.** [Lemmas 2.1](CentroAffine/CurveMotion.lean) and [2.2](CentroAffine/HarnackEvolution.lean) give the evolution of $\mathcal{P}$. We apply the [maximum principle](CentroAffine/HarnackStrip.lean) to $\mathcal{R}$ and let the initial time tend to $-\infty$ in (2.3) to obtain [Proposition 2.3 and Corollary 2.4](CentroAffine/Harnack.lean).
 - **§3.** We compute the [affine frame](CentroAffine/CurveFrame.lean) and prove [(3.1) for bodies with centroid at the origin](CentroAffine/Centroid.lean) and [linear invariance of the isoperimetric ratio](CentroAffine/LinearInvariance.lean). The [change of parametrization](CentroAffine/Curve.lean) gives (3.2). We [differentiate along the moving curve](CentroAffine/Transport.lean) in Proposition 3.1 and Lemma 3.2.
   - **Lemmas 3.2–3.7.** We derive the [evolution of area and affine perimeter](CentroAffine/Evolution.lean) and prove monotonicity of the [area product](CentroAffine/Product.lean) and the [isoperimetric ratio](CentroAffine/Ratio.lean). Integrating (3.4) gives the [bound on the ratio of the extrema](CentroAffine/Pinching.lean). Taking $\ell=2$ in (3.3) gives [Lemma 3.7](CentroAffine/DissipationRate.lean).
   - **Corollaries 3.8–3.10.** We [minimize the length](CentroAffine/GeometryLength.lean) under special linear transformations and use [Hölder’s inequality](CentroAffine/Perimeter.lean). The [growth of the area](CentroAffine/AreaGrowth.lean) gives the contradiction in [Corollary 3.9](CentroAffine/Dissipation.lean). The [oscillation estimate](CentroAffine/Oscillation.lean) and [Lemma 10 of Andrews](CentroAffine/GeometryExtrema.lean) [3] give [uniform convergence along a sequence](CentroAffine/Uniform.lean).
 - **§4.** After [John’s normalization and Blaschke selection](CentroAffine/GeometryLimit.lean), we pass to the [weak Monge–Ampère equation and apply Petty’s lemma](CentroAffine/GeometryWeak.lean). [Monotonicity and (3.1)](CentroAffine/Ancient.lean) give $\Omega_2=2\pi$ at every time. Equality in Lemma 3.7 gives the [contracting ellipses](CentroAffine/Contraction.lean).
+
+</details>
 
 ## Formalization Notes
 
