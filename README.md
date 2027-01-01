@@ -37,7 +37,13 @@ Lean 4 (`v4.37.0`) formalization of *Centro-affine normal flows on curves: Harna
 
 ### 1. Proof of the Harnack estimate, pp. 1191–1192
 
-In the second line of the estimate for $\partial_t\mathcal{R}$ at a maximum, the factors $s^{2+6\alpha}\mathfrak{r}^{2\alpha}$ and $s^{2+9\alpha}\mathfrak{r}^{3\alpha-1}$ should both read $s^{1+6\alpha}\mathfrak{r}^{2\alpha}$. By [(2.1) and (2.2)](CentroAffine/HarnackAlgebra.lean), the coefficient of this common factor is $2(1+3\alpha)/(1-\alpha)\leq 0$ for $p\geq 1$.
+In the second line of the estimate for $\partial_t\mathcal{R}$ at a maximum, the factors $s^{2+6\alpha}\mathfrak{r}^{2\alpha}$ and $s^{2+9\alpha}\mathfrak{r}^{3\alpha-1}$ should both read $s^{1+6\alpha}\mathfrak{r}^{2\alpha}$. By [(2.1) and (2.2)](CentroAffine/HarnackAlgebra.lean), the coefficient of this common factor is
+
+$$
+\frac{2(1+3\alpha)}{1-\alpha}\leq 0
+$$
+
+for $p\geq 1$.
 
 ### 2. Lemma 3.5, p. 1194
 
@@ -45,7 +51,13 @@ In the first line after (3.4), [integration by parts](CentroAffine/Pinching.lean
 
 ### 3. Corollaries 3.8 and 3.10, pp. 1195–1196
 
-Since $\int_{\partial K}\sigma\thinspace d\mathfrak{s}=2A$, [Hölder’s inequality](CentroAffine/Moments.lean) yields $\Omega_1^3\leq 2A\Omega_2^2$. The missing factor of $2$ changes only the constants in the two estimates.
+Since
+
+$$
+\int_{\partial K}\sigma\thinspace d\mathfrak{s}=2A,
+$$
+
+[Hölder’s inequality](CentroAffine/Moments.lean) yields $\Omega_1^3\leq 2A\Omega_2^2$. The missing factor of $2$ changes only the constants in the two estimates.
 
 ### 4. Proof of the main theorem, p. 1197
 
