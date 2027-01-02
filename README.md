@@ -37,13 +37,7 @@ Lean 4 (`v4.37.0`) formalization of *Centro-affine normal flows on curves: Harna
 
 ### 1. Proof of the Harnack estimate, pp. 1191–1192
 
-In the second line of the estimate for $\partial_t\mathcal{R}$ at a maximum, the factors $s^{2+6\alpha}\mathfrak{r}^{2\alpha}$ and $s^{2+9\alpha}\mathfrak{r}^{3\alpha-1}$ should both read $s^{1+6\alpha}\mathfrak{r}^{2\alpha}$. By [(2.1) and (2.2)](CentroAffine/HarnackAlgebra.lean), the coefficient of this common factor is
-
-$$
-\frac{2(1+3\alpha)}{1-\alpha}\leq 0
-$$
-
-for $p\geq 1$.
+In the second line of the estimate for $\partial_t\mathcal{R}$ at a maximum, the factors $s^{2+6\alpha}\mathfrak{r}^{2\alpha}$ and $s^{2+9\alpha}\mathfrak{r}^{3\alpha-1}$ should both read $s^{1+6\alpha}\mathfrak{r}^{2\alpha}$. By [(2.1) and (2.2)](CentroAffine/HarnackAlgebra.lean), the coefficient of this common factor is $2(1+3\alpha)/(1-\alpha)\leq 0$ for $p\geq 1$.
 
 ### 2. Lemma 3.5, p. 1194
 
