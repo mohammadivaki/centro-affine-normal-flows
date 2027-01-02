@@ -45,13 +45,7 @@ In the first line after (3.4), [integration by parts](CentroAffine/Pinching.lean
 
 ### 3. Corollaries 3.8 and 3.10, pp. 1195–1196
 
-Since
-
-$$
-\int_{\partial K}\sigma\thinspace d\mathfrak{s}=2A,
-$$
-
-[Hölder’s inequality](CentroAffine/Moments.lean) yields $\Omega_1^3\leq 2A\Omega_2^2$. The missing factor of $2$ changes only the constants in the two estimates.
+Since $\int_{\partial K}\sigma\thinspace d\mathfrak{s}=2A$,[Hölder’s inequality](CentroAffine/Moments.lean) yields $\Omega_1^3\leq 2A\Omega_2^2$. The missing factor of $2$ changes only the constants in the two estimates.
 
 ### 4. Proof of the main theorem, p. 1197
 
